@@ -160,7 +160,7 @@ export function DepartmentsPage() {
         </button>
       </div>
       <p style={{ color: 'var(--color-ink-muted)', marginBottom: 'var(--space-5)' }}>
-        Manage the departments employees can be assigned to.
+        <span style={{ color: '#c9cdc7' }}>Manage the departments employees can be assigned to.</span>
       </p>
 
       <div style={{ display: 'flex', gap: 'var(--space-3)', alignItems: 'flex-end', marginBottom: 'var(--space-5)', flexWrap: 'wrap' }}>

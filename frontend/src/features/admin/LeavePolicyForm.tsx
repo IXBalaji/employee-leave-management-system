@@ -69,6 +69,7 @@ export function LeavePolicyForm({ leaveTypes, initialData, submitting, onSubmit,
         <Field label="Description" error={errors.description?.message}>
           <Input {...register('description')} />
         </Field>
+        <Input placeholder="Internal tag (optional)" />
       </div>
 
       <h4 className={styles.rulesTitle}>Leave type rules</h4>
